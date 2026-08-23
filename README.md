@@ -67,3 +67,4 @@ npm run start
   tags in the document head rather than `next/font/google`, so the fonts
   load at runtime in the browser; this avoids any build-time dependency on
   reaching fonts.googleapis.com.
+Deployment update
